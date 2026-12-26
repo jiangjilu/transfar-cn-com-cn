@@ -1,0 +1,174 @@
+{
+  "name": "传方健康网",
+  "url": "https://www.transfar-cn.com.cn/",
+  "description": "传方健康网面向家庭健康决策者与中老年读者，分享体重管理、饮食营养、运动健身、睡眠情绪、血压血糖日常记录、家用健康器械选购保养和节气养生知识，参考权威指南整理，帮你把健康习惯落到每天的生活里。",
+  "language": "zh-CN",
+  "categories": [
+    {
+      "name": "吃与营养",
+      "url": "https://www.transfar-cn.com.cn/list/yingyang/"
+    },
+    {
+      "name": "膳食纤维",
+      "url": "https://www.transfar-cn.com.cn/list/xianwei/"
+    },
+    {
+      "name": "三餐搭配",
+      "url": "https://www.transfar-cn.com.cn/list/sancan/"
+    },
+    {
+      "name": "食物成分表",
+      "url": "https://www.transfar-cn.com.cn/list/chengfenbiao/"
+    },
+    {
+      "name": "饮水与饮料",
+      "url": "https://www.transfar-cn.com.cn/list/yinshui/"
+    },
+    {
+      "name": "动与健身",
+      "url": "https://www.transfar-cn.com.cn/list/yundong/"
+    },
+    {
+      "name": "跑步走路",
+      "url": "https://www.transfar-cn.com.cn/list/paobu/"
+    },
+    {
+      "name": "力量训练",
+      "url": "https://www.transfar-cn.com.cn/list/liliang/"
+    },
+    {
+      "name": "拉伸放松",
+      "url": "https://www.transfar-cn.com.cn/list/lashen/"
+    },
+    {
+      "name": "久坐改善",
+      "url": "https://www.transfar-cn.com.cn/list/jiuzuo/"
+    },
+    {
+      "name": "睡眠情绪",
+      "url": "https://www.transfar-cn.com.cn/list/shuimian/"
+    },
+    {
+      "name": "作息调整",
+      "url": "https://www.transfar-cn.com.cn/list/zuoxi/"
+    },
+    {
+      "name": "睡前习惯",
+      "url": "https://www.transfar-cn.com.cn/list/shuiqian/"
+    },
+    {
+      "name": "情绪减压",
+      "url": "https://www.transfar-cn.com.cn/list/qingxu/"
+    },
+    {
+      "name": "体重管理",
+      "url": "https://www.transfar-cn.com.cn/list/tizhong/",
+      "article_count": 1
+    },
+    {
+      "name": "体重记录",
+      "url": "https://www.transfar-cn.com.cn/list/jilu/"
+    },
+    {
+      "name": "热量与份量",
+      "url": "https://www.transfar-cn.com.cn/list/reliang/"
+    },
+    {
+      "name": "平台期应对",
+      "url": "https://www.transfar-cn.com.cn/list/pingtaiqi/"
+    },
+    {
+      "name": "全家计划",
+      "url": "https://www.transfar-cn.com.cn/list/jihua/"
+    },
+    {
+      "name": "慢病生活",
+      "url": "https://www.transfar-cn.com.cn/list/manbing/"
+    },
+    {
+      "name": "血压日常",
+      "url": "https://www.transfar-cn.com.cn/list/xueya/"
+    },
+    {
+      "name": "血糖日常",
+      "url": "https://www.transfar-cn.com.cn/list/xuetang/"
+    },
+    {
+      "name": "体检报告",
+      "url": "https://www.transfar-cn.com.cn/list/tijian/"
+    },
+    {
+      "name": "生活习惯",
+      "url": "https://www.transfar-cn.com.cn/list/xiguan/"
+    },
+    {
+      "name": "家用器械",
+      "url": "https://www.transfar-cn.com.cn/list/qixie/",
+      "article_count": 1
+    },
+    {
+      "name": "血压计",
+      "url": "https://www.transfar-cn.com.cn/list/xueyaji/"
+    },
+    {
+      "name": "血糖仪",
+      "url": "https://www.transfar-cn.com.cn/list/xuetangyi/"
+    },
+    {
+      "name": "制氧机",
+      "url": "https://www.transfar-cn.com.cn/list/zhiyangji/"
+    },
+    {
+      "name": "体温计",
+      "url": "https://www.transfar-cn.com.cn/list/tiwenji/"
+    },
+    {
+      "name": "选购保养",
+      "url": "https://www.transfar-cn.com.cn/list/baoyang/"
+    }
+  ],
+  "latest_articles": [
+    {
+      "title": "健康科普门户常见问题：冬季养生和流感科普怎么看",
+      "url": "https://www.transfar-cn.com.cn/view/4.html",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "健康科普门户怎么做才靠谱？读者这样辨别和使用",
+      "url": "https://www.transfar-cn.com.cn/view/3.html",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "健康科普门户入门必读：家用器械的信息怎么看、怎么用",
+      "url": "https://www.transfar-cn.com.cn/view/2.html",
+      "date": "2026-12-26"
+    },
+    {
+      "title": "健康科普门户里的体重管理内容，冬天该怎么看怎么用",
+      "url": "https://www.transfar-cn.com.cn/view/1.html",
+      "date": "2026-12-26"
+    }
+  ],
+  "pages": [
+    {
+      "title": "关于我们",
+      "url": "https://www.transfar-cn.com.cn/about"
+    },
+    {
+      "title": "联系我们",
+      "url": "https://www.transfar-cn.com.cn/contact"
+    },
+    {
+      "title": "免责声明",
+      "url": "https://www.transfar-cn.com.cn/disclaimer"
+    },
+    {
+      "title": "帮助",
+      "url": "https://www.transfar-cn.com.cn/help"
+    }
+  ],
+  "sitemap": "https://www.transfar-cn.com.cn/sitemap.xml",
+  "llms_txt": "https://www.transfar-cn.com.cn/llms.txt",
+  "openapi": "https://www.transfar-cn.com.cn/api/openapi.json",
+  "mcp": "https://www.transfar-cn.com.cn/mcp"
+}
