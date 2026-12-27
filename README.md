@@ -6,12 +6,12 @@
 
 ## 栏目
 
-- [吃与营养](https://www.transfar-cn.com.cn/list/yingyang/)（2 篇）
+- [吃与营养](https://www.transfar-cn.com.cn/list/yingyang/)（3 篇）
   - [膳食纤维](https://www.transfar-cn.com.cn/list/xianwei/)
   - [三餐搭配](https://www.transfar-cn.com.cn/list/sancan/)
   - [食物成分表](https://www.transfar-cn.com.cn/list/chengfenbiao/)
   - [饮水与饮料](https://www.transfar-cn.com.cn/list/yinshui/)
-- [动与健身](https://www.transfar-cn.com.cn/list/yundong/)
+- [动与健身](https://www.transfar-cn.com.cn/list/yundong/)（1 篇）
   - [跑步走路](https://www.transfar-cn.com.cn/list/paobu/)
   - [力量训练](https://www.transfar-cn.com.cn/list/liliang/)
   - [拉伸放松](https://www.transfar-cn.com.cn/list/lashen/)
@@ -39,6 +39,8 @@
 
 ## 最新文章
 
+- [冬至过后保暖和作息怎么调整？流感季锻炼提醒](https://www.transfar-cn.com.cn/view/15.html) 2026-12-28
+- [冬至前后保暖、作息与流感季饮食，怎么安排更稳妥](https://www.transfar-cn.com.cn/view/14.html) 2026-12-28
 - [冬至过后怎么吃怎么睡？保暖、作息与流感季饮食提醒](https://www.transfar-cn.com.cn/view/13.html) 2026-12-27
 - [健康科普门户常见问题：冬至后保暖作息与流感季怎么看](https://www.transfar-cn.com.cn/view/12.html) 2026-12-27
 - [冬至后养生看什么？健康科普门户常见问题解答](https://www.transfar-cn.com.cn/view/11.html) 2026-12-27
@@ -47,8 +49,6 @@
 - [慢病人群怎么用好健康科普门户？冬季常见问题解答](https://www.transfar-cn.com.cn/view/8.html) 2026-12-27
 - [膳食纤维高的食物有哪些？六类食物帮你吃够](https://www.transfar-cn.com.cn/view/7.html) 2026-12-27
 - [冬至后怎么养生？健康科普门户入门必读的保暖与作息要点](https://www.transfar-cn.com.cn/view/6.html) 2026-12-26
-- [体重管理常见问题：健康科普门户的内容怎么用](https://www.transfar-cn.com.cn/view/5.html) 2026-12-26
-- [健康科普门户常见问题：冬季养生和流感科普怎么看](https://www.transfar-cn.com.cn/view/4.html) 2026-12-26
 
 ## 关于
 
