@@ -7,7 +7,7 @@
 ## 栏目
 
 - [吃与营养](https://www.transfar-cn.com.cn/list/yingyang/)（3 篇）
-  - [膳食纤维](https://www.transfar-cn.com.cn/list/xianwei/)（1 篇）
+  - [膳食纤维](https://www.transfar-cn.com.cn/list/xianwei/)（3 篇）
   - [三餐搭配](https://www.transfar-cn.com.cn/list/sancan/)
   - [食物成分表](https://www.transfar-cn.com.cn/list/chengfenbiao/)
   - [饮水与饮料](https://www.transfar-cn.com.cn/list/yinshui/)
@@ -39,6 +39,8 @@
 
 ## 最新文章
 
+- [乙肝患者，一点豆腐都不能吃？医生：真正不能吃的是这几物](https://www.transfar-cn.com.cn/view/20.html) 2026-12-29
+- [河北再障专家如何选择 吴维海解析中西医结合思路](https://www.transfar-cn.com.cn/view/19.html) 2026-12-29
 - [冬至前后体重管理怎么做：保暖、作息与流感季安排](https://www.transfar-cn.com.cn/view/18.html) 2026-12-29
 - [冬至后怎么保暖调作息？流感季的睡眠与情绪科普](https://www.transfar-cn.com.cn/view/17.html) 2026-12-29
 - [重症肌无力：别误把“无力”当成累](https://www.transfar-cn.com.cn/view/16.html) 2026-12-28
@@ -47,8 +49,6 @@
 - [冬至过后怎么吃怎么睡？保暖、作息与流感季饮食提醒](https://www.transfar-cn.com.cn/view/13.html) 2026-12-27
 - [健康科普门户常见问题：冬至后保暖作息与流感季怎么看](https://www.transfar-cn.com.cn/view/12.html) 2026-12-27
 - [冬至后养生看什么？健康科普门户常见问题解答](https://www.transfar-cn.com.cn/view/11.html) 2026-12-27
-- [体重管理入门：用健康科普门户看懂减重这件事](https://www.transfar-cn.com.cn/view/10.html) 2026-12-27
-- [慢病生活入门：健康科普门户怎么看、怎么用才靠谱](https://www.transfar-cn.com.cn/view/9.html) 2026-12-27
 
 ## 关于
 
