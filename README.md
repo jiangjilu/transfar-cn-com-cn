@@ -7,7 +7,7 @@
 ## 栏目
 
 - [吃与营养](https://www.transfar-cn.com.cn/list/yingyang/)（3 篇）
-  - [膳食纤维](https://www.transfar-cn.com.cn/list/xianwei/)
+  - [膳食纤维](https://www.transfar-cn.com.cn/list/xianwei/)（1 篇）
   - [三餐搭配](https://www.transfar-cn.com.cn/list/sancan/)
   - [食物成分表](https://www.transfar-cn.com.cn/list/chengfenbiao/)
   - [饮水与饮料](https://www.transfar-cn.com.cn/list/yinshui/)
@@ -16,11 +16,11 @@
   - [力量训练](https://www.transfar-cn.com.cn/list/liliang/)
   - [拉伸放松](https://www.transfar-cn.com.cn/list/lashen/)
   - [久坐改善](https://www.transfar-cn.com.cn/list/jiuzuo/)
-- [睡眠情绪](https://www.transfar-cn.com.cn/list/shuimian/)
+- [睡眠情绪](https://www.transfar-cn.com.cn/list/shuimian/)（1 篇）
   - [作息调整](https://www.transfar-cn.com.cn/list/zuoxi/)
   - [睡前习惯](https://www.transfar-cn.com.cn/list/shuiqian/)
   - [情绪减压](https://www.transfar-cn.com.cn/list/qingxu/)
-- [体重管理](https://www.transfar-cn.com.cn/list/tizhong/)（3 篇）
+- [体重管理](https://www.transfar-cn.com.cn/list/tizhong/)（4 篇）
   - [体重记录](https://www.transfar-cn.com.cn/list/jilu/)
   - [热量与份量](https://www.transfar-cn.com.cn/list/reliang/)
   - [平台期应对](https://www.transfar-cn.com.cn/list/pingtaiqi/)
@@ -39,6 +39,9 @@
 
 ## 最新文章
 
+- [冬至前后体重管理怎么做：保暖、作息与流感季安排](https://www.transfar-cn.com.cn/view/18.html) 2026-12-29
+- [冬至后怎么保暖调作息？流感季的睡眠与情绪科普](https://www.transfar-cn.com.cn/view/17.html) 2026-12-29
+- [重症肌无力：别误把“无力”当成累](https://www.transfar-cn.com.cn/view/16.html) 2026-12-28
 - [冬至过后保暖和作息怎么调整？流感季锻炼提醒](https://www.transfar-cn.com.cn/view/15.html) 2026-12-28
 - [冬至前后保暖、作息与流感季饮食，怎么安排更稳妥](https://www.transfar-cn.com.cn/view/14.html) 2026-12-28
 - [冬至过后怎么吃怎么睡？保暖、作息与流感季饮食提醒](https://www.transfar-cn.com.cn/view/13.html) 2026-12-27
@@ -46,9 +49,6 @@
 - [冬至后养生看什么？健康科普门户常见问题解答](https://www.transfar-cn.com.cn/view/11.html) 2026-12-27
 - [体重管理入门：用健康科普门户看懂减重这件事](https://www.transfar-cn.com.cn/view/10.html) 2026-12-27
 - [慢病生活入门：健康科普门户怎么看、怎么用才靠谱](https://www.transfar-cn.com.cn/view/9.html) 2026-12-27
-- [慢病人群怎么用好健康科普门户？冬季常见问题解答](https://www.transfar-cn.com.cn/view/8.html) 2026-12-27
-- [膳食纤维高的食物有哪些？六类食物帮你吃够](https://www.transfar-cn.com.cn/view/7.html) 2026-12-27
-- [冬至后怎么养生？健康科普门户入门必读的保暖与作息要点](https://www.transfar-cn.com.cn/view/6.html) 2026-12-26
 
 ## 关于
 

@@ -11,7 +11,8 @@
     },
     {
       "name": "膳食纤维",
-      "url": "https://www.transfar-cn.com.cn/list/xianwei/"
+      "url": "https://www.transfar-cn.com.cn/list/xianwei/",
+      "article_count": 1
     },
     {
       "name": "三餐搭配",
@@ -48,7 +49,8 @@
     },
     {
       "name": "睡眠情绪",
-      "url": "https://www.transfar-cn.com.cn/list/shuimian/"
+      "url": "https://www.transfar-cn.com.cn/list/shuimian/",
+      "article_count": 1
     },
     {
       "name": "作息调整",
@@ -65,7 +67,7 @@
     {
       "name": "体重管理",
       "url": "https://www.transfar-cn.com.cn/list/tizhong/",
-      "article_count": 3
+      "article_count": 4
     },
     {
       "name": "体重记录",
@@ -132,6 +134,21 @@
   ],
   "latest_articles": [
     {
+      "title": "冬至前后体重管理怎么做：保暖、作息与流感季安排",
+      "url": "https://www.transfar-cn.com.cn/view/18.html",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "冬至后怎么保暖调作息？流感季的睡眠与情绪科普",
+      "url": "https://www.transfar-cn.com.cn/view/17.html",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "重症肌无力：别误把“无力”当成累",
+      "url": "https://www.transfar-cn.com.cn/view/16.html",
+      "date": "2026-12-28"
+    },
+    {
       "title": "冬至过后保暖和作息怎么调整？流感季锻炼提醒",
       "url": "https://www.transfar-cn.com.cn/view/15.html",
       "date": "2026-12-28"
@@ -165,21 +182,6 @@
       "title": "慢病生活入门：健康科普门户怎么看、怎么用才靠谱",
       "url": "https://www.transfar-cn.com.cn/view/9.html",
       "date": "2026-12-27"
-    },
-    {
-      "title": "慢病人群怎么用好健康科普门户？冬季常见问题解答",
-      "url": "https://www.transfar-cn.com.cn/view/8.html",
-      "date": "2026-12-27"
-    },
-    {
-      "title": "膳食纤维高的食物有哪些？六类食物帮你吃够",
-      "url": "https://www.transfar-cn.com.cn/view/7.html",
-      "date": "2026-12-27"
-    },
-    {
-      "title": "冬至后怎么养生？健康科普门户入门必读的保暖与作息要点",
-      "url": "https://www.transfar-cn.com.cn/view/6.html",
-      "date": "2026-12-26"
     }
   ],
   "pages": [
