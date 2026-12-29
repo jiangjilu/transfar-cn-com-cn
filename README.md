@@ -7,7 +7,7 @@
 ## 栏目
 
 - [吃与营养](https://www.transfar-cn.com.cn/list/yingyang/)（3 篇）
-  - [膳食纤维](https://www.transfar-cn.com.cn/list/xianwei/)（10 篇）
+  - [膳食纤维](https://www.transfar-cn.com.cn/list/xianwei/)（13 篇）
   - [三餐搭配](https://www.transfar-cn.com.cn/list/sancan/)
   - [食物成分表](https://www.transfar-cn.com.cn/list/chengfenbiao/)
   - [饮水与饮料](https://www.transfar-cn.com.cn/list/yinshui/)
@@ -39,6 +39,9 @@
 
 ## 最新文章
 
+- [沈刚教授受聘正雅“GS研发终身首席科学家”](https://www.transfar-cn.com.cn/view/30.html) 2026-12-29
+- [包皮过长如何判断，日常清洁与就医时机怎么把握](https://www.transfar-cn.com.cn/view/29.html) 2026-12-29
+- [角膜偏薄还能做近视手术吗？重庆爱成眼科专家科普：别只看角膜厚度](https://www.transfar-cn.com.cn/view/28.html) 2026-12-29
 - [医生直言：过了60岁，运动不是越少越安全，这几个习惯得换过来](https://www.transfar-cn.com.cn/view/27.html) 2026-12-29
 - [25岁熬出尿毒症、33岁突发心梗！医生警告：熬夜对身体的“层层渗透”，比你想象的更致命](https://www.transfar-cn.com.cn/view/26.html) 2026-12-29
 - [合源生物纳基奥仑赛注射液获沙特食品药品监督管理局新药上市批准，迈出全球商业化关键一步](https://www.transfar-cn.com.cn/view/25.html) 2026-12-29
@@ -46,9 +49,6 @@
 - [白云山花城药业祛痰止咳颗粒慢阻肺临床应用研究项目正式启动](https://www.transfar-cn.com.cn/view/23.html) 2026-12-29
 - [临床数据亮眼！目爱可双元智构离焦镜片，为早发性近视带来防控新选择](https://www.transfar-cn.com.cn/view/22.html) 2026-12-29
 - [聚势谋远 昇无止境｜当瘦2026年度盛典圆满落幕，共启体重管理高质量新征程](https://www.transfar-cn.com.cn/view/21.html) 2026-12-29
-- [乙肝患者，一点豆腐都不能吃？医生：真正不能吃的是这几物](https://www.transfar-cn.com.cn/view/20.html) 2026-12-29
-- [河北再障专家如何选择 吴维海解析中西医结合思路](https://www.transfar-cn.com.cn/view/19.html) 2026-12-29
-- [冬至前后体重管理怎么做：保暖、作息与流感季安排](https://www.transfar-cn.com.cn/view/18.html) 2026-12-29
 
 ## 关于
 
