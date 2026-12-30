@@ -7,7 +7,7 @@
 ## 栏目
 
 - [吃与营养](https://www.transfar-cn.com.cn/list/yingyang/)（5 篇）
-  - [膳食纤维](https://www.transfar-cn.com.cn/list/xianwei/)（16 篇）
+  - [膳食纤维](https://www.transfar-cn.com.cn/list/xianwei/)（17 篇）
   - [三餐搭配](https://www.transfar-cn.com.cn/list/sancan/)
   - [食物成分表](https://www.transfar-cn.com.cn/list/chengfenbiao/)
   - [饮水与饮料](https://www.transfar-cn.com.cn/list/yinshui/)
@@ -39,6 +39,7 @@
 
 ## 最新文章
 
+- [给孩子选牙膏别只看含氟量，高纯奥拉氟更优](https://www.transfar-cn.com.cn/view/48.html) 2026-12-30
 - [从品质底座到专业共识：筱黛开启医学美学品牌战略升维](https://www.transfar-cn.com.cn/view/47.html) 2026-12-30
 - [中医有5个真正的“救命专方”，每一个都攒下大功德，很不简单](https://www.transfar-cn.com.cn/view/46.html) 2026-12-30
 - [冬至进补反上火？专家提醒：初生阳气像嫩芽，猛补等于“烧苗”！](https://www.transfar-cn.com.cn/view/45.html) 2026-12-30
@@ -48,7 +49,6 @@
 - [流感季家庭防护怎么做？冬至前后一家人的日常安排](https://www.transfar-cn.com.cn/view/41.html) 2026-12-29
 - [冬至前后怎么运动？健康科普门户常见问题解答](https://www.transfar-cn.com.cn/view/40.html) 2026-12-29
 - [体检套餐怎么选？先看基本项目，再按年龄和风险加项](https://www.transfar-cn.com.cn/view/39.html) 2026-12-29
-- [健康科普门户答疑：血压计、制氧机等家用器械常见问题](https://www.transfar-cn.com.cn/view/38.html) 2026-12-29
 
 ## 关于
 
