@@ -7,7 +7,7 @@
 ## 栏目
 
 - [吃与营养](https://www.transfar-cn.com.cn/list/yingyang/)（7 篇）
-  - [膳食纤维](https://www.transfar-cn.com.cn/list/xianwei/)（41 篇）
+  - [膳食纤维](https://www.transfar-cn.com.cn/list/xianwei/)（42 篇）
   - [三餐搭配](https://www.transfar-cn.com.cn/list/sancan/)
   - [食物成分表](https://www.transfar-cn.com.cn/list/chengfenbiao/)
   - [饮水与饮料](https://www.transfar-cn.com.cn/list/yinshui/)
@@ -39,6 +39,7 @@
 
 ## 最新文章
 
+- [全国近半人中招！这4个“餐桌陋习”正在把幽门螺杆菌喂给全家](https://www.transfar-cn.com.cn/view/77.html) 2027-01-01
 - [甲流“中招”后，除了发烧，身体这6个地方会疼痛](https://www.transfar-cn.com.cn/view/76.html) 2027-01-01
 - [春节前后饮食作息指南：聚餐控盐控油、饮酒提醒与老幼饮食](https://www.transfar-cn.com.cn/view/75.html) 2027-01-01
 - [春节聚餐怎么控盐控油？剩菜保存要点一次说清](https://www.transfar-cn.com.cn/view/74.html) 2027-01-01
@@ -48,7 +49,6 @@
 - [甲流高发，少吃橘子香蕉，多吃这4果，钾含量高，营养解乏特滋润](https://www.transfar-cn.com.cn/view/70.html) 2026-12-31
 - [“吃饭七分饱”被推翻了？医生：过了57岁，吃饭尽量要做到这5点](https://www.transfar-cn.com.cn/view/69.html) 2026-12-31
 - [寒冬送暖 仁心延续——仲景宛西制药暖冬行捐赠仪式在郑州举行](https://www.transfar-cn.com.cn/view/68.html) 2026-12-31
-- [诺西那生钠高剂量给药方案在中国获批 为SMA患者提供高剂量治疗选择](https://www.transfar-cn.com.cn/view/67.html) 2026-12-31
 
 ## 关于
 
