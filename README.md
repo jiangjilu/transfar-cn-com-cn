@@ -7,7 +7,7 @@
 ## 栏目
 
 - [吃与营养](https://www.transfar-cn.com.cn/list/yingyang/)（5 篇）
-  - [膳食纤维](https://www.transfar-cn.com.cn/list/xianwei/)（23 篇）
+  - [膳食纤维](https://www.transfar-cn.com.cn/list/xianwei/)（25 篇）
   - [三餐搭配](https://www.transfar-cn.com.cn/list/sancan/)
   - [食物成分表](https://www.transfar-cn.com.cn/list/chengfenbiao/)
   - [饮水与饮料](https://www.transfar-cn.com.cn/list/yinshui/)
@@ -39,6 +39,8 @@
 
 ## 最新文章
 
+- [西红柿是富硒蔬菜？医生多次建议：甲状腺不好，要常吃这6种蔬菜](https://www.transfar-cn.com.cn/view/58.html) 2026-12-31
+- [香蕉再被点名！甲状腺不好的人吃对，坚持一段时间，会有 4个意想不到的变化，但切记几个要点！](https://www.transfar-cn.com.cn/view/57.html) 2026-12-31
 - [冬至过后怎么保暖调作息？流感季防护要点说清楚](https://www.transfar-cn.com.cn/view/56.html) 2026-12-31
 - [二十四节气养生食谱怎么搭？冬至到小寒这样安排三餐](https://www.transfar-cn.com.cn/view/55.html) 2026-12-31
 - [【汤医科普】做肠镜检查，清肠药怎么服用？](https://www.transfar-cn.com.cn/view/54.html) 2026-12-30
@@ -47,8 +49,6 @@
 - [您有洗屁股的习惯吗？提醒：天天洗肛门的人，能收获4个惊人好处](https://www.transfar-cn.com.cn/view/51.html) 2026-12-30
 - [同一流感季竟能反复中招？2026年三种毒株同时活跃，这类人群阳性率最高](https://www.transfar-cn.com.cn/view/50.html) 2026-12-30
 - [查出骨质疏松就猛补钙和维生素D？医生提醒：骨头不是空瓶子，补错了反而越补越脆！](https://www.transfar-cn.com.cn/view/49.html) 2026-12-30
-- [给孩子选牙膏别只看含氟量，高纯奥拉氟更优](https://www.transfar-cn.com.cn/view/48.html) 2026-12-30
-- [从品质底座到专业共识：筱黛开启医学美学品牌战略升维](https://www.transfar-cn.com.cn/view/47.html) 2026-12-30
 
 ## 关于
 
