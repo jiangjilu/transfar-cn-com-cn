@@ -7,7 +7,7 @@
 ## 栏目
 
 - [吃与营养](https://www.transfar-cn.com.cn/list/yingyang/)（8 篇）
-  - [膳食纤维](https://www.transfar-cn.com.cn/list/xianwei/)（45 篇）
+  - [膳食纤维](https://www.transfar-cn.com.cn/list/xianwei/)（46 篇）
   - [三餐搭配](https://www.transfar-cn.com.cn/list/sancan/)
   - [食物成分表](https://www.transfar-cn.com.cn/list/chengfenbiao/)
   - [饮水与饮料](https://www.transfar-cn.com.cn/list/yinshui/)
@@ -39,6 +39,7 @@
 
 ## 最新文章
 
+- [3组经得住考验的中成药搭档，护心通脉稳斑块，比单吃好处更全面](https://www.transfar-cn.com.cn/view/82.html) 2027-01-02
 - [节日熬夜后怎么补觉？作息调整的分步做法](https://www.transfar-cn.com.cn/view/81.html) 2027-01-02
 - [别再把清淡当成吃素！医生说55岁以后，饭桌上最该补的是这一样](https://www.transfar-cn.com.cn/view/80.html) 2027-01-01
 - [高危行为3天查艾滋太早？疾控医生：四代试剂也要等两周](https://www.transfar-cn.com.cn/view/79.html) 2027-01-01
@@ -48,7 +49,6 @@
 - [春节前后饮食作息指南：聚餐控盐控油、饮酒提醒与老幼饮食](https://www.transfar-cn.com.cn/view/75.html) 2027-01-01
 - [春节聚餐怎么控盐控油？剩菜保存要点一次说清](https://www.transfar-cn.com.cn/view/74.html) 2027-01-01
 - [桂圆壳泡水有什么功效与作用呢?](https://www.transfar-cn.com.cn/view/73.html) 2026-12-31
-- [看得舒服，才算真的好：上海新视界眼科近视手术的“四组参数”](https://www.transfar-cn.com.cn/view/72.html) 2026-12-31
 
 ## 关于
 
