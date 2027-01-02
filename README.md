@@ -7,7 +7,7 @@
 ## 栏目
 
 - [吃与营养](https://www.transfar-cn.com.cn/list/yingyang/)（8 篇）
-  - [膳食纤维](https://www.transfar-cn.com.cn/list/xianwei/)（46 篇）
+  - [膳食纤维](https://www.transfar-cn.com.cn/list/xianwei/)（52 篇）
   - [三餐搭配](https://www.transfar-cn.com.cn/list/sancan/)
   - [食物成分表](https://www.transfar-cn.com.cn/list/chengfenbiao/)
   - [饮水与饮料](https://www.transfar-cn.com.cn/list/yinshui/)
@@ -39,16 +39,16 @@
 
 ## 最新文章
 
+- [12月健康预警：流感高峰叠加诺如暴发，这种“无味杀手”比病毒更致命！](https://www.transfar-cn.com.cn/view/88.html) 2027-01-02
+- [2027寒假摘镜想赶春节前恢复？按2月6日倒推三段时间](https://www.transfar-cn.com.cn/view/87.html) 2027-01-02
+- [放假躺三天刷手机，脖子僵真是躺出来的？](https://www.transfar-cn.com.cn/view/86.html) 2027-01-02
+- [【健康科普】1月份健康风险提示](https://www.transfar-cn.com.cn/view/85.html) 2027-01-02
+- [胃炎患者不能吃花椒？医生告诫：不止花椒，3种调味品也最好别吃](https://www.transfar-cn.com.cn/view/84.html) 2027-01-02
+- [2日：老人睡枕头高12厘米，晚上睡不到6个小时的话，血管就会慢慢堵塞](https://www.transfar-cn.com.cn/view/83.html) 2027-01-02
 - [3组经得住考验的中成药搭档，护心通脉稳斑块，比单吃好处更全面](https://www.transfar-cn.com.cn/view/82.html) 2027-01-02
 - [节日熬夜后怎么补觉？作息调整的分步做法](https://www.transfar-cn.com.cn/view/81.html) 2027-01-02
 - [别再把清淡当成吃素！医生说55岁以后，饭桌上最该补的是这一样](https://www.transfar-cn.com.cn/view/80.html) 2027-01-01
 - [高危行为3天查艾滋太早？疾控医生：四代试剂也要等两周](https://www.transfar-cn.com.cn/view/79.html) 2027-01-01
-- [不要等半年才后悔！晨起的这支烟，让肺的五个变化悄悄来](https://www.transfar-cn.com.cn/view/78.html) 2027-01-01
-- [全国近半人中招！这4个“餐桌陋习”正在把幽门螺杆菌喂给全家](https://www.transfar-cn.com.cn/view/77.html) 2027-01-01
-- [甲流“中招”后，除了发烧，身体这6个地方会疼痛](https://www.transfar-cn.com.cn/view/76.html) 2027-01-01
-- [春节前后饮食作息指南：聚餐控盐控油、饮酒提醒与老幼饮食](https://www.transfar-cn.com.cn/view/75.html) 2027-01-01
-- [春节聚餐怎么控盐控油？剩菜保存要点一次说清](https://www.transfar-cn.com.cn/view/74.html) 2027-01-01
-- [桂圆壳泡水有什么功效与作用呢?](https://www.transfar-cn.com.cn/view/73.html) 2026-12-31
 
 ## 关于
 
